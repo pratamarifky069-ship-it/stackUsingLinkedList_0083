@@ -35,7 +35,7 @@ public:
         return value;
     }
 
-    void pop()
+    void pop()  // fungsi pop data
     {
         if (isEmpty())
         {
