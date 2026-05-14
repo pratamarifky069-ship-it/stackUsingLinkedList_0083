@@ -18,7 +18,7 @@ public:
 class stack
 {
 private:
-    Node *top;
+    Node *top;  // pointer top stack
 
 public:
     stack()
