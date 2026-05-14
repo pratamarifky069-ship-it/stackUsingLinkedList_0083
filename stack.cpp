@@ -120,7 +120,7 @@ int main()  // fungsi utama program
             cout << "Program selesai." <<endl;
             break;
         default:
-            cout << "invalid choice. Try again." << endl;
+            cout << "Pilihan tidak valid. Coba lagi." << endl;
             break;
         }
         cout << endl;
