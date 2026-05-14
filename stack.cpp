@@ -2,13 +2,13 @@
 
 using namespace std;
 
-class Node 
+class Node // class untuk node linked list
 {
 public:
     int data;
     Node *next;
 
-    Node()
+    Node()  // constructor node
     {
         next = NULL;
     }
