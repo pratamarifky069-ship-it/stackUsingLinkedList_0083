@@ -47,7 +47,7 @@ public:
         cout << "Nilai yang dihapus: " << top->data << endl;
     }
 
-    void peek()
+    void peek() // fungsi melihat data teratas
     {
         if (top == NULL)
         {
