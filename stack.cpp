@@ -65,7 +65,7 @@ public:
         }
     }
 
-    bool isEmpty()
+    bool isEmpty()  // fungsi cek stack kosong
     {
         return top == NULL;
     }
