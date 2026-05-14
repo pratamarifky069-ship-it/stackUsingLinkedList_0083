@@ -91,7 +91,7 @@ int main()  // fungsi utama program
         switch (choice)
         {
         case 1:
-            cout << "Enter the value to push: ";
+            cout << "Masukkan nilai: ";
             cin >> value;
             stack.push(value);
             break;
