@@ -117,7 +117,7 @@ int main()  // fungsi utama program
             break;
 
         case 4:
-            cout << "Exiting program." <<endl;
+            cout << "Program selesai." <<endl;
             break;
         default:
             cout << "invalid choice. Try again." << endl;
