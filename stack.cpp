@@ -51,7 +51,7 @@ public:
     {
         if (top == NULL)
         {
-            cout << "List is empty." << endl;
+            cout << "Stack kosong." << endl;
         }
         else
         {
