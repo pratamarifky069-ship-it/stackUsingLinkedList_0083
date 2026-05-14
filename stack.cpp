@@ -25,7 +25,7 @@ public:
     {
         top = NULL;
     }
-    int push(int value)
+    int push(int value) // fungsi push data
     {
         Node *newNode = new Node();
         newNode->data = value;
