@@ -21,7 +21,7 @@ private:
     Node *top;  // pointer top stack
 
 public:
-    stack()
+    stack() // constructor stack
     {
         top = NULL;
     }
