@@ -127,3 +127,4 @@ int main()  // fungsi utama program
     }
     return 0;
 };
+// program stack linked list selesai
