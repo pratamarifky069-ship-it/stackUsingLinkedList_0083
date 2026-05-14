@@ -71,7 +71,7 @@ public:
     }
 };
 
-int main()
+int main()  // fungsi utama program
 {
     stack stack;
 
