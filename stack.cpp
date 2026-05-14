@@ -31,7 +31,7 @@ public:
         newNode->data = value;
         newNode->next = top;
         top = newNode;
-        cout << "Push value: " << value << endl;
+        cout << "Nilai push: " << value << endl;
         return value;
     }
 
