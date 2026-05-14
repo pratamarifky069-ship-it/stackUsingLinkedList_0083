@@ -6,7 +6,7 @@ class Node // class untuk node linked list
 {
 public:
     int data;
-    Node *next;
+    Node *next; // pointer node *next
 
     Node()  // constructor node
     {
