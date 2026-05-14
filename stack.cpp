@@ -14,7 +14,7 @@ public:
     }
 };
 
-// stack class
+// stack class untuk operasi push pop peek
 class stack
 {
 private:
